@@ -1,10 +1,12 @@
 # Data Science and Machine Learning using Python Workshop
 
+![Python](https://img.shields.io/badge/Python-3-blue) ![Jupyter](https://img.shields.io/badge/Jupyter-notebooks-F37626)
+
 Welcome to the **Data Science and Machine Learning using Python Workshop** repository! This repository contains all the course materials, including Jupyter notebooks, datasets, and resources, to help you learn and practice data science and machine learning concepts using Python.
 
 ---
 
-## **Course Overview**
+## Course Overview
 This workshop is designed to provide a comprehensive introduction to **Data Science** and **Machine Learning** using Python. The course is divided into two main sections:
 
 1. **Python for Data Science**: Covers foundational topics like data manipulation, visualization, and statistical analysis using Python libraries such as NumPy, Pandas, and Matplotlib.
@@ -14,7 +16,7 @@ Each topic is accompanied by a hands-on lab in the form of a Jupyter notebook, a
 
 ---
 
-## **Repository Structure**
+## Repository Structure
 The repository is organized as follows:
 
 ```
@@ -50,22 +52,22 @@ The repository is organized as follows:
 
 ---
 
-## **Getting Started**
+## Getting Started
 To get started with the course materials, follow these steps:
 
-### **1. Clone the Repository**
+### 1. Clone the Repository
 Clone this repository to your local machine using the following command:
 ```bash
 git clone https://github.com/yahya-khalaf/Data-Science-and-Machine-Learning-using-Python-Workshop.git
 ```
 
-### **2. Set Up the Environment**
+### 2. Set Up the Environment
 Install the required Python libraries by running:
 ```bash
 pip install -r requirements.txt
 ```
 
-### **3. Launch Jupyter Notebook**
+### 3. Launch Jupyter Notebook
 Start Jupyter Notebook to access the course materials:
 ```bash
 jupyter notebook
@@ -75,8 +77,8 @@ Navigate to the desired topic folder and open the corresponding `.ipynb` file to
 
 ---
 
-## **Course Topics**
-### **Python for Data Science**
+## Course Topics
+### Python for Data Science
 1. **Read and Write Data to Files**
 2. **Data Pickling**
 3. **Data Science with Python**
@@ -94,7 +96,7 @@ Navigate to the desired topic folder and open the corresponding `.ipynb` file to
 15. **Line, Bar, and Scatter Plots**
 16. **Histogram Graphs**
 
-### **Machine Learning using Python**
+### Machine Learning using Python
 1. **Data Preprocessing**
 2. **Feature Scaling**
 3. **Handling Missing Data**
@@ -123,7 +125,7 @@ Navigate to the desired topic folder and open the corresponding `.ipynb` file to
 
 ---
 
-## **Requirements**
+## Requirements
 The required Python libraries are listed in `requirements.txt`. You can install them using:
 ```bash
 pip install -r requirements.txt
@@ -131,21 +133,22 @@ pip install -r requirements.txt
 
 ---
 
-## **Contributing**
+## Contributing
 If you’d like to contribute to this repository (e.g., by fixing issues, adding new topics, or improving documentation), feel free to open a **pull request**. Your contributions are welcome!
 
 ---
 
-## **Acknowledgements**
+## Acknowledgements
 Special thanks to all the contributors and educators who helped create and refine these materials. Your efforts have made this workshop possible!
 
 ---
 
-## **Contact**
+## Contact
 For questions or feedback, feel free to reach out:
-- **Email**: [yahya.khalaf54@gmail.com]
-- **LinkedIn**: [https://www.linkedin.com/in/yahya-khalaf54/]
-- 
+- **Email**: [yahya.khalaf54@gmail.com](mailto:yahya.khalaf54@gmail.com)
+- **LinkedIn**: [yahya-khalaf54](https://www.linkedin.com/in/yahya-khalaf54/)
+- **Website**: [yahya.alariny.org](https://yahya.alariny.org/)
+
 ---
 
 Happy learning! 🚀
